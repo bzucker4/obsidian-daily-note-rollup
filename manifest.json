@@ -1,0 +1,11 @@
+{
+	"id": "daily-note-rollup",
+	"name": "Daily Note Rollup",
+	"version": "1.0.0",
+	"minAppVersion": "1.4.4",
+	"description": "Collect the unfinished tasks and open questions from your recent daily notes into one review note, each linked back to the note and line it came from. Your daily notes are never changed.",
+	"author": "Brian Zucker",
+	"authorUrl": "https://github.com/bzucker4",
+	"fundingUrl": "https://github.com/sponsors/bzucker4",
+	"isDesktopOnly": false
+}
